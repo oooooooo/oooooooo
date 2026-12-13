@@ -1,4 +1,4 @@
-# Hi, I'm oooooooo 👋
+# Helloooooooo 👋
 
 ## CLI
 
@@ -51,13 +51,13 @@ text or Markdown.
 - **[wayback-auto-open](https://github.com/oooooooo/wayback-auto-open.user.js)**
  Jump to the oldest archived version of any page, automatically when the
 page returns 404.
-- **[youtube-time-saver](https://github.com/oooooooo/youtube-time-saver.user.js)**  
+- **[youtube-time-saver](https://github.com/oooooooo/youtube-time-saver.user.js)**
  Play YouTube videos at high speed, except for music, and list the timestamps
 found in comments.
 
 ## Windows
 
-- **[Kakusho](https://github.com/oooooooo/kakusho)**  
+- **[Kakusho](https://github.com/oooooooo/kakusho)**
  Quick screenshots with lightweight annotation, like Skitch on Mac.
 
 - **[sayuw-ime](https://github.com/oooooooo/sayuw-ime)**
