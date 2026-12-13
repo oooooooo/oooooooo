@@ -18,7 +18,7 @@ own: no `---` as in Marp.
 
 ## npm
 
-- **[@noooooooode/libphonenumber-jp](https://github.com/oooooooo/libphonenumber-jp)**
+- **[libphonenumber-jp](https://github.com/oooooooo/libphonenumber-jp)**
  A lightweight libphonenumber-js, with Japanese numbers only.
 
 ## Userscripts
