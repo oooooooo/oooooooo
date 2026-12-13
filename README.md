@@ -59,6 +59,5 @@ found in comments.
 
 - **[Kakusho](https://github.com/oooooooo/kakusho)**
  Quick screenshots with lightweight annotation, like Skitch on Mac.
-
 - **[sayuw-ime](https://github.com/oooooooo/sayuw-ime)**
  Turn the Japanese IME off with `Ctrl + Left Win` and on with `Ctrl + Right Win`.
