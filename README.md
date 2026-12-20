@@ -11,7 +11,7 @@ ones you pick and confirm.
  Evernote to Markdown, straight from the local cache. No ENEX, no API.
 - **[kil](https://github.com/oooooooo/kil)**
  An fzf-like process killer: find and kill processes interactively, or the
-ones listening on a port with `kil :3000`. No fzf needed.
+ones listening on a port with `kil :3000`.
 - **[merv](https://github.com/oooooooo/merv)**
  Markdown to PDF with Mermaid.js and Vivliostyle CLI. Pages break on their
 own: no `---` as in Marp.
