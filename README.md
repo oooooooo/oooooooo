@@ -41,6 +41,8 @@ own: no `---` as in Marp.
 
 - **[drag-search](https://github.com/oooooooo/drag-search.user.js)**
  Drag a link to open it, or drag selected text to search it, in a new tab.
+- **[raindrop-sweep](https://github.com/oooooooo/raindrop-sweep)**
+ Open 16 Raindrop bookmarks in new tabs and delete them — one click.
 - **[remove-22](https://github.com/oooooooo/remove-22.user.js)**
  Strip Amazon Japan associate tags (`tag=*-22`) from links on every site.
 - **[right-click-rights](https://github.com/oooooooo/right-click-rights.user.js)**
