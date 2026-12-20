@@ -7,7 +7,6 @@
 ones you pick and confirm.
 - **[csvless](https://github.com/oooooooo/csvless)**
  A less- and vi-like CSV viewer and editor, with limited Excel support.
-- **[export-evernote](https://github.com/oooooooo/export-evernote)**
  Evernote to Markdown, straight from the local cache. No ENEX, no API.
 - **[kil](https://github.com/oooooooo/kil)**
  An fzf-like process killer: find and kill processes interactively, or the
