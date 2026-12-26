@@ -6,8 +6,8 @@
  Find caches you can delete on macOS and Linux / WSL, and delete only the
 ones you pick and confirm.
 - **[csvless](https://github.com/oooooooo/csvless)**
- A less- and vi-like CSV viewer and editor, with limited Excel support.
- Evernote to Markdown, straight from the local cache. No ENEX, no API.
+ A fast, less- and vi-like viewer and editor for massive CSV files. Opens and
+edits Excel files (`.xlsx`) too.
 - **[kil](https://github.com/oooooooo/kil)**
  An fzf-like process killer: find and kill processes interactively, or the
 ones listening on a port with `kil :3000`.
@@ -39,7 +39,8 @@ own: no `---` as in Marp.
 ### Japan
 
 - **[remove-22](https://github.com/oooooooo/remove-22.user.js)**
- Strip Amazon Japan associate tags (`tag=*-22`) from links on every site.
+ Strip Amazon Japan associate tags (`tag=*-22`) and tracking parameters such as
+`utm_*` and `fbclid` from links and page URLs.
 - **[sbisec](https://github.com/oooooooo/sbisec.user.js)**
  Show profit percentages and three-month price graphs on the SBI Securities
 account page.
