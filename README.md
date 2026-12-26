@@ -36,14 +36,20 @@ own: no `---` as in Marp.
 - **[hatena-bookmark-counter](https://github.com/oooooooo/hatena-bookmark-counter.user.js)**
  Show Hatena Bookmark badges next to links with at least 3 bookmarks.
 
+### Japan
+
+- **[remove-22](https://github.com/oooooooo/remove-22.user.js)**
+ Strip Amazon Japan associate tags (`tag=*-22`) from links on every site.
+- **[sbisec](https://github.com/oooooooo/sbisec.user.js)**
+ Show profit percentages and three-month price graphs on the SBI Securities
+account page.
+
 ### Others
 
 - **[drag-search](https://github.com/oooooooo/drag-search.user.js)**
  Drag a link to open it, or drag selected text to search it, in a new tab.
 - **[raindrop-sweep](https://github.com/oooooooo/raindrop-sweep)**
  Open 16 Raindrop bookmarks in new tabs and delete them — one click.
-- **[remove-22](https://github.com/oooooooo/remove-22.user.js)**
- Strip Amazon Japan associate tags (`tag=*-22`) from links on every site.
 - **[right-click-rights](https://github.com/oooooooo/right-click-rights.user.js)**
  Give back right-click, text selection and copy on sites that block them.
 - **[swiss-army-copy](https://github.com/oooooooo/swiss-army-copy.user.js)**
