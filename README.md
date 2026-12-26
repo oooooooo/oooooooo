@@ -24,8 +24,8 @@ own: no `---` as in Marp.
 
 ### GitHub
 
-- **[github-auto-open-repo-search](https://github.com/oooooooo/github-auto-open-repo-search.user.js)**
- Open the Top repositories search on the GitHub dashboard automatically.
+- **[github-focus-top-repositories-search](https://github.com/oooooooo/github-focus-top-repositories-search.user.js)**
+ Open and focus the Top repositories search on the GitHub dashboard automatically.
 - **[github-star](https://github.com/oooooooo/github-star.user.js)**
  Show GitHub star counts next to repository links on any web page.
 
